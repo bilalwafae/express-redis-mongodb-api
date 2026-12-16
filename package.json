@@ -1,0 +1,9 @@
+{
+  "name": "express-redis-mongodb-api",
+  "version": "1.0.0",
+  "description": "API Express avec MongoDB et cache Redis",
+  "main": "src/server.js",
+  "scripts": { "start": "node --env-file=.env src/server.js" },
+  "engines": { "node": ">=20.6" },
+  "dependencies": { "express": "^5.1.0", "mongodb": "^6.10.0", "redis": "^5.0.0" }
+}
